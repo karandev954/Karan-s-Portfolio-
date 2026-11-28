@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan Chander | Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Karan Chander, a BS Software Engineering student at the University of Sindh, Jamshoro, learning full-stack web development.">
+  <meta name="theme-color" content="#1f2f6b">
+
+  <!-- Tells the CSS that JavaScript is running, so the phone menu is only hidden when JS can open it again -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Fonts from Google Fonts (SIL Open Font License): Bricolage Grotesque for headings, Atkinson Hyperlegible for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Skip link: lets keyboard users jump straight to the content (accessibility) -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- 14. NAVIGATION: a side menu on desktop, a top bar with a Menu button on phones.
+       Each link points to the id of a section below. The script ticks them off as you scroll. -->
+  <header class="site-header">
+    <a class="brand" href="#home">Karan Chander</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#objective">Career objective</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Technical skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#case-study">Case study</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#cv">Resume / CV</a></li>
+        <li><a href="#profiles">GitHub &amp; profiles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 01. HOME / HERO -->
+    <section id="home" class="hero">
+      <img class="hero-photo" src="assets/images/karan.jpg" alt="Portrait of Karan Chander" width="600" height="600">
+      <div class="hero-text">
+        <h1><span>Karan</span> <span>Chander</span></h1>
+        <p class="headline">Software Engineering student and aspiring <span class="nowrap">full-stack</span> developer</p>
+        <p>I am a third-year Software Engineering student at the University of Sindh, Jamshoro. I am learning to build responsive web applications, and this portfolio shows my journey so far.</p>
+        <!-- Status list: done, in progress, next. Keep these three lines true. -->
+        <ul class="status-list">
+          <li class="done"><span class="sr-only">Done: </span>Built Nextup, an Android study planner, with Google AI Studio</li>
+          <li class="doing"><span class="sr-only">In progress: </span>Learning JavaScript, Git and GitHub</li>
+          <li class="next"><span class="sr-only">Next: </span>Build <span class="nowrap">full-stack</span> projects with a backend</li>
+        </ul>
+        <div class="button-row">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn btn-outline" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT ME -->
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am Karan Chander, a BS Software Engineering student at the University of Sindh, Jamshoro. I chose Software Engineering because I am passionate about technology and problem-solving, and I enjoy building things that can make a real difference. I want to understand how technology works and use my skills to create innovative solutions.</p>
+      <p>I have built Nextup, an Android study planner, with the help of Google AI Studio, and I am now strengthening my web development foundation step by step.</p>
+      <h3>Strengths</h3>
+      <ul>
+        <li>Self-learning and curiosity</li>
+        <li>Problem-solving and creative thinking</li>
+      </ul>
+      <h3>Interests</h3>
+      <ul>
+        <li>Artificial intelligence and emerging technologies</li>
+        <li>Software development and building innovative applications</li>
+        <li>Exploring new ideas, learning and personal growth</li>
+      </ul>
+    </section>
+
+    <!-- 03. CAREER OBJECTIVE -->
+    <section id="objective">
+      <h2>Career objective</h2>
+      <p>My goal is to become a full-stack developer and, in the future, grow into an AI engineer. I want to work on real projects where I can keep learning, contribute to a team, and improve my skills.</p>
+    </section>
+
+    <!-- 04. EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <article class="card">
+        <h3>BS Software Engineering</h3>
+        <p>University of Sindh, Jamshoro</p>
+        <p>Currently in 3rd year (6th semester)</p>
+        <ul>
+          <li>Current coursework: Parallel and Distributed Computing, Software Construction and Software Project Management</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 05. TECHNICAL SKILLS (the brief lists: languages, frameworks, databases, parallel programming tools,
+         distributed systems, operating systems, developer tools. Show only what is true for you.) -->
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Web development</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Developer tools</h3>
+          <ul>
+            <li>Visual Studio Code</li>
+            <li>AI assistants (ChatGPT, Claude, Gemini, Google AI Studio) for learning and project support</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Android (from my Nextup project)</h3>
+          <p>Used in Nextup, which I built with AI assistance. I am still learning these.</p>
+          <ul>
+            <li>Kotlin</li>
+            <li>Jetpack Compose and Material 3</li>
+            <li>Room database (SQLite)</li>
+            <li>MVVM architecture</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>From my CIT course</h3>
+          <ul>
+            <li>Introduction to IT</li>
+            <li>Microsoft Office</li>
+            <li>Photoshop</li>
+            <li>Internet</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Currently learning</h3>
+          <ul class="status-list">
+            <li class="doing">JavaScript</li>
+            <li class="doing">Git and GitHub</li>
+            <li class="doing">Parallel and distributed computing concepts</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. PROJECTS (the brief needs at least 3, each with problem, solution, tech stack, screenshot, links) -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>These projects are part of my learning journey. Each card says what the project does, what I used and what my part was.</p>
+      <div class="projects-grid">
+
+        <article class="card project project-featured">
+          <img class="phone-shot" src="assets/images/nextup.jpg" alt="Screenshot of the Nextup home screen in dark mode: a Next Up card with Add Task and Focus Timer buttons, a Today's Snapshot summary, and a bottom menu with Home, Tasks, Planner, Insights and Settings." width="480" height="960">
+          <div class="project-body">
+            <h3>Nextup</h3>
+            <p>An offline-first Android app for planning tasks and study time. Status: finished.</p>
+            <dl class="facts">
+              <dt>Problem</dt>
+              <dd>Students juggle assignments, deadlines and study time, and many planner apps need an account or an internet connection.</dd>
+              <dt>Solution</dt>
+              <dd>A native Android app with tasks, a planner, a focus timer, progress insights, reminders, and light and dark themes. Data is stored on the phone.</dd>
+              <dt>Tech stack</dt>
+              <dd>Kotlin, Jetpack Compose with Material 3, MVVM, Room (SQLite), DataStore, Kotlin Coroutines and Flow, AlarmManager notifications.</dd>
+              <dt>My role</dt>
+              <dd>I designed the app (features, screens and requirements) and built it with Google AI Studio.</dd>
+            </dl>
+            <p><a href="#case-study">Read the case study</a></p>
+          </div>
+        </article>
+
+        <article class="card project">
+          <h3>TechGear Store</h3>
+          <p>A small online shop page.</p>
+          <dl class="facts">
+            <dt>Problem</dt>
+            <dd>I wanted to practise how an online shop shows products and keeps a cart total.</dd>
+            <dt>Solution</dt>
+            <dd>A product page with four items, Add to Cart buttons, a live item counter, a total price and a Clear Cart button.</dd>
+            <dt>Tech stack</dt>
+            <dd>HTML, CSS, JavaScript</dd>
+            <dt>My role</dt>
+            <dd>Built by me while learning web development. I took help from AI tools where I got confused.</dd>
+          </dl>
+          <p class="project-links">
+            <a href="https://karandev954.github.io/student-portfolio/Project1/index.html" target="_blank" rel="noopener">Live demo<span class="sr-only"> of TechGear Store (opens in a new tab)</span></a>
+            <a href="https://github.com/karandev954/student-portfolio" target="_blank" rel="noopener">Source code<span class="sr-only"> of TechGear Store (opens in a new tab)</span></a>
+          </p>
+        </article>
+
+        <article class="card project">
+          <h3>Campus Portal</h3>
+          <p>A university portal page with sample content.</p>
+          <dl class="facts">
+            <dt>Problem</dt>
+            <dd>Students need one place to find departments and notices, and a way to ask questions.</dd>
+            <dt>Solution</dt>
+            <dd>A portal page for a sample university with four degree programmes, a notice board with demo notices and an inquiry form.</dd>
+            <dt>Tech stack</dt>
+            <dd>HTML, CSS, JavaScript</dd>
+            <dt>My role</dt>
+            <dd>Built by me while learning web development. I took help from AI tools where I got confused.</dd>
+          </dl>
+          <p class="project-links">
+            <a href="https://karandev954.github.io/student-portfolio/Project2/index.html" target="_blank" rel="noopener">Live demo<span class="sr-only"> of Campus Portal (opens in a new tab)</span></a>
+            <a href="https://github.com/karandev954/student-portfolio" target="_blank" rel="noopener">Source code<span class="sr-only"> of Campus Portal (opens in a new tab)</span></a>
+          </p>
+        </article>
+
+        <article class="card project">
+          <h3>Student GPA Calculator</h3>
+          <p>A semester GPA calculator for students.</p>
+          <dl class="facts">
+            <dt>Problem</dt>
+            <dd>Calculating a semester GPA by hand is slow and easy to get wrong.</dd>
+            <dt>Solution</dt>
+            <dd>Add each course with its credit hours and letter grade, and the page shows the total credits and the semester GPA (grade scale from A = 4.0 down to F = 0.0).</dd>
+            <dt>Tech stack</dt>
+            <dd>HTML, CSS, JavaScript</dd>
+            <dt>My role</dt>
+            <dd>Built by me while learning web development. I took help from AI tools where I got confused.</dd>
+          </dl>
+          <p class="project-links">
+            <a href="https://karandev954.github.io/student-portfolio/Project3/index.html" target="_blank" rel="noopener">Live demo<span class="sr-only"> of Student GPA Calculator (opens in a new tab)</span></a>
+            <a href="https://github.com/karandev954/student-portfolio" target="_blank" rel="noopener">Source code<span class="sr-only"> of Student GPA Calculator (opens in a new tab)</span></a>
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 07. PROJECT CASE STUDY (featured project: Nextup) -->
+    <section id="case-study">
+      <h2>Case study: Nextup</h2>
+      <h3>My role</h3>
+      <p>I came up with the idea, decided which features the app needs, and wrote a detailed project prompt that described the screens, the data and the design. I then used Google AI Studio to generate the Android app from that prompt, and I am learning how the Kotlin code works step by step.</p>
+      <h3>Process</h3>
+      <ol>
+        <li>Planned the app: the problem, who it is for, and the features students need (tasks with due dates and reminders, a planner, a Today view, progress insights and a focus timer).</li>
+        <li>Wrote a detailed prompt that covered the architecture, the screens, the data and the visual design.</li>
+        <li>Used Google AI Studio to build the Android app from that prompt.</li>
+      </ol>
+      <h3>Implementation choices</h3>
+      <p>Nextup is a native Android app written in Kotlin. The interface uses Jetpack Compose and Material 3, with Navigation Compose to move between screens. It follows the MVVM architecture with a repository, and uses Kotlin Coroutines and Flow for updates. Tasks, subjects and study sessions are stored in a local Room (SQLite) database, and DataStore keeps settings such as the theme, display name, study goals and timer preferences. Reminders use AlarmManager and Android notifications, and a boot receiver restores them after the phone restarts. I chose an offline-first design, so the first version keeps all data on the phone and needs no server.</p>
+      <h3>Challenges</h3>
+      <p>As a beginner, my main challenge was understanding how the generated parts fit together: the MVVM structure, the Room database and the reminders. I am learning these ideas step by step, and this portfolio is part of that journey.</p>
+      <h3>Outcome</h3>
+      <p>A finished, working Android app with Home, Tasks, Planner, Insights and Settings screens, local storage, reminders, and light and dark themes. It taught me how a real app is organised, and how important clear requirements are when working with an AI assistant.</p>
+    </section>
+
+    <!-- 08. EXPERIENCE / TRAINING (use "Academic Experience" if you are new to industry) -->
+    <section id="experience">
+      <h2>Experience &amp; training</h2>
+      <article class="card">
+        <h3>Academic experience</h3>
+        <p>BS Software Engineering, University of Sindh, Jamshoro</p>
+        <ul>
+          <li>Built Nextup, an Android study planner (see Projects).</li>
+          <li>Built three small web projects while learning HTML, CSS and JavaScript (see Projects).</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>CIT training</h3>
+        <p>Sardar Yaseen Malik Institute of Science and Technology, Mirpurkhas</p>
+        <p>Six-month course, 2020. Topics covered: introduction to IT, Photoshop, MS Office and the Internet.</p>
+      </article>
+    </section>
+
+    <!-- 09. CERTIFICATIONS & COURSES -->
+    <section id="certifications">
+      <h2>Certifications &amp; courses</h2>
+      <article class="card">
+        <h3>Course of Information Technology (CIT)</h3>
+        <p>Issued by Sardar Yaseen Malik Institute of Science and Technology, Mirpurkhas</p>
+        <p>2020, six months</p>
+      </article>
+    </section>
+
+    <!-- 10. ACHIEVEMENTS & AWARDS -->
+    <section id="achievements">
+      <h2>Achievements &amp; awards</h2>
+      <p>I am early in my software engineering journey and working toward my first achievements. This section will grow as I earn them.</p>
+    </section>
+
+    <!-- 11. RESUME / CV -->
+    <section id="cv">
+      <h2>Resume / CV</h2>
+      <p>View or download my current CV as a PDF.</p>
+      <div class="button-row">
+        <a class="btn" href="assets/cv/Karan-Chander-CV.pdf" target="_blank" rel="noopener">View CV<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="btn btn-outline" href="assets/cv/Karan-Chander-CV.pdf" download>Download CV (PDF)</a>
+      </div>
+    </section>
+
+    <!-- 12. GITHUB & PROFESSIONAL PROFILES -->
+    <section id="profiles">
+      <h2>GitHub &amp; professional profiles</h2>
+      <ul>
+        <li><a href="https://github.com/karandev954" target="_blank" rel="noopener">GitHub: karandev954<span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+    </section>
+
+    <!-- 13. CONTACT (a mailto link needs no server or JavaScript) -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am happy to connect about learning opportunities, collaboration and feedback. Feel free to email me.</p>
+      <p><a href="mailto:karan.chanderbheel@gmail.com">karan.chanderbheel@gmail.com</a></p>
+    </section>
+
+  </main>
+
+  <!-- 14. FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Karan Chander. All rights reserved.</p>
+    <nav aria-label="Footer navigation">
+      <ul class="footer-links">
+        <li><a href="#home">Back to top</a></li>
+        <li><a href="mailto:karan.chanderbheel@gmail.com">Email</a></li>
+        <li><a href="https://github.com/karandev954" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+    </nav>
+    <p class="credits">Built with HTML, CSS and JavaScript. Fonts: Bricolage Grotesque and Atkinson Hyperlegible, from Google Fonts (SIL Open Font License).</p>
+  </footer>
+
+</body>
+</html>
