@@ -5,8 +5,8 @@ It presents my profile as a BS Software Engineering student at the University of
 
 This project was created for the *Professional IT Portfolio Development & Web Deployment* activity of the Parallel and Distributed Computing course (Department of Software Engineering, University of Sindh, Jamshoro).
 
-- **Live website:** _add your Vercel / Netlify link here after deployment_
-- **Source code:** https://github.com/karandev954/_add-your-repository-name_
+- **Live website:** https://karan-portfolio-rho-umber.vercel.app
+- **Source code:** https://github.com/karandev954/karan-portfolio
 
 ## Sections
 
